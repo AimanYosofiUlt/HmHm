@@ -21,4 +21,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "HmHm"
 include(":app")
- 
+include(":designSystem")
